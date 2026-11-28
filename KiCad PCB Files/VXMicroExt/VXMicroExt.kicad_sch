@@ -4494,12 +4494,6 @@
 		(uuid "7a530245-0ee4-4409-9fd8-5584fd524e9a")
 	)
 	(junction
-		(at 375.92 270.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81d6c7ba-e746-401e-a926-ba5d9f264e54")
-	)
-	(junction
 		(at 213.36 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4613,7 +4607,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 251.46) (xy 372.11 259.08)
+			(xy 373.38 232.41) (xy 373.38 240.03)
 		)
 		(stroke
 			(width 0)
@@ -4976,7 +4970,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 266.7) (xy 372.11 270.51)
+			(xy 373.38 247.65) (xy 373.38 252.73)
 		)
 		(stroke
 			(width 0)
@@ -5023,16 +5017,6 @@
 			(type default)
 		)
 		(uuid "2bfa191f-638c-4c01-8c8e-8aee25c90db8")
-	)
-	(wire
-		(pts
-			(xy 379.73 266.7) (xy 379.73 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d2671d9-0611-4987-951f-877ef5deeaa2")
 	)
 	(wire
 		(pts
@@ -5123,16 +5107,6 @@
 			(type default)
 		)
 		(uuid "34c44d1a-c67f-4455-b390-a0934f14be7a")
-	)
-	(wire
-		(pts
-			(xy 379.73 251.46) (xy 379.73 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "353b4af8-b6ec-49db-a3fa-587d4c261ce7")
 	)
 	(wire
 		(pts
@@ -5384,16 +5358,6 @@
 			(type default)
 		)
 		(uuid "4c801392-662a-4181-acbf-a4e7b36e96c4")
-	)
-	(wire
-		(pts
-			(xy 372.11 270.51) (xy 375.92 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ce8e9b8-0fd4-420d-9baf-9b573e0083d5")
 	)
 	(wire
 		(pts
@@ -6808,16 +6772,6 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 270.51) (xy 375.92 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb7c111e-853b-43c1-b91f-1c97199829a8")
-	)
-	(wire
-		(pts
 			(xy 518.16 194.31) (xy 518.16 200.66)
 		)
 		(stroke
@@ -7047,7 +7001,7 @@
 		(uuid "24bf9a19-1488-475d-a42d-c619318c0135")
 	)
 	(label "5V_enable"
-		(at 372.11 251.46 90)
+		(at 373.38 232.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7165,16 +7119,6 @@
 			(justify right bottom)
 		)
 		(uuid "6aa21ac7-58ef-4730-8bec-1c3ced6fad7f")
-	)
-	(label "5V_aux_enable"
-		(at 379.73 251.46 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6edca329-5934-4788-ac2f-d25bcade38e0")
 	)
 	(label "active_hi_2"
 		(at 83.82 270.51 0)
@@ -12176,7 +12120,7 @@
 	)
 	(symbol
 		(lib_id "VXDash_passives:Res")
-		(at 372.11 262.89 0)
+		(at 373.38 243.84 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12185,7 +12129,7 @@
 		(dnp no)
 		(uuid "621ae32f-36ed-4191-a369-14717b84df0d")
 		(property "Reference" "R4"
-			(at 369.57 261.6199 0)
+			(at 370.84 242.5699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12194,7 +12138,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 369.57 264.1599 0)
+			(at 370.84 245.1099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12203,7 +12147,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 370.332 262.89 90)
+			(at 371.602 243.84 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12212,7 +12156,7 @@
 			)
 		)
 		(property "Datasheet" "http://datasheet.octopart.com/RC0603FR-0710KL-Yageo-datasheet-141265859.pdf"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12221,7 +12165,7 @@
 			)
 		)
 		(property "Description" "Thick film resistor 10kΩ ±1% 100mW 0603"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12230,7 +12174,7 @@
 			)
 		)
 		(property "Tol" "1%"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12239,7 +12183,7 @@
 			)
 		)
 		(property "Power" "100mW"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12248,7 +12192,7 @@
 			)
 		)
 		(property "Type" ""
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12257,7 +12201,7 @@
 			)
 		)
 		(property "MFT" "Yageo"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12266,7 +12210,7 @@
 			)
 		)
 		(property "MFT_PN" "RC0603FR-0710KL"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12275,7 +12219,7 @@
 			)
 		)
 		(property "LCSC" "C98220"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12284,7 +12228,7 @@
 			)
 		)
 		(property "LCSC alt" ""
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12293,7 +12237,7 @@
 			)
 		)
 		(property "JLCPCB" "C25804"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12302,7 +12246,7 @@
 			)
 		)
 		(property "PBX_MFT" "Yageo Group"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12311,7 +12255,7 @@
 			)
 		)
 		(property "PBX_PN" "RC0603FR-0710KL"
-			(at 372.11 262.89 0)
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12401,7 +12345,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 375.92 270.51 0)
+		(at 373.38 252.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12409,7 +12353,7 @@
 		(dnp no)
 		(uuid "683b25b3-75ac-486d-ad35-b4ba1c56572b")
 		(property "Reference" "#PWR011"
-			(at 375.92 276.86 0)
+			(at 373.38 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12418,7 +12362,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 375.9959 277.5871 90)
+			(at 373.4559 259.8071 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12427,7 +12371,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 375.92 270.51 0)
+			(at 373.38 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12436,7 +12380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 270.51 0)
+			(at 373.38 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12445,7 +12389,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 375.92 270.51 0)
+			(at 373.38 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12657,166 +12601,6 @@
 			(project "VXMicroExt"
 				(path "/f2858fc4-50de-4ff0-a01c-5b985ee14aef"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VXDash_passives:Res")
-		(at 379.73 262.89 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b0c7db1-e441-4d6f-823e-b7ebdf479dfd")
-		(property "Reference" "R5"
-			(at 382.27 261.6199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 382.27 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 377.952 262.89 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://datasheet.octopart.com/RC0603FR-0710KL-Yageo-datasheet-141265859.pdf"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Thick film resistor 10kΩ ±1% 100mW 0603"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tol" "1%"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power" "100mW"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Type" ""
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MFT" "Yageo"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MFT_PN" "RC0603FR-0710KL"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C98220"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt" ""
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB" "C25804"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PBX_MFT" "Yageo Group"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PBX_PN" "RC0603FR-0710KL"
-			(at 379.73 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "312e689b-6047-4178-b089-2b1466550b2c")
-		)
-		(pin "2"
-			(uuid "13108c18-b696-48ba-be72-a52e6c3e1121")
-		)
-		(instances
-			(project "VXMicroExt"
-				(path "/f2858fc4-50de-4ff0-a01c-5b985ee14aef"
-					(reference "R5")
 					(unit 1)
 				)
 			)
