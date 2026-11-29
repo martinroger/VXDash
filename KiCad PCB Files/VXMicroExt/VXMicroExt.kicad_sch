@@ -4422,12 +4422,6 @@
 		(uuid "3d1d0e82-11cc-4724-99e9-924f87f1de4b")
 	)
 	(junction
-		(at 492.76 205.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46b55a7d-dbd9-4a7d-8500-3bda251f2eb6")
-	)
-	(junction
 		(at 509.27 361.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4444,12 +4438,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fecaecb-c1d6-4afb-a187-bdb95a4e57a5")
-	)
-	(junction
-		(at 491.49 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5da9d3e0-b985-47fe-9b2e-7a730b101166")
 	)
 	(junction
 		(at 356.87 48.26)
@@ -4708,16 +4696,6 @@
 	)
 	(wire
 		(pts
-			(xy 497.84 201.93) (xy 492.76 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c1c3b7d-2cca-48b0-b6bc-d5c23dd857af")
-	)
-	(wire
-		(pts
 			(xy 342.9 175.26) (xy 353.06 175.26)
 		)
 		(stroke
@@ -4745,6 +4723,16 @@
 			(type default)
 		)
 		(uuid "0fecd635-09d0-4016-812f-9938c01f6ce7")
+	)
+	(wire
+		(pts
+			(xy 490.22 201.93) (xy 497.84 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11b75dc4-1262-44e4-bea2-8807a1ebb2b8")
 	)
 	(wire
 		(pts
@@ -5250,6 +5238,16 @@
 	)
 	(wire
 		(pts
+			(xy 488.95 175.26) (xy 496.57 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f55ed6c-f5d9-4246-8c11-1128746a17d7")
+	)
+	(wire
+		(pts
 			(xy 121.92 261.62) (xy 115.57 261.62)
 		)
 		(stroke
@@ -5641,16 +5639,6 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 179.07) (xy 496.57 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6592cccb-b3f6-400f-97c3-15161f1ed2f6")
-	)
-	(wire
-		(pts
 			(xy 532.13 36.83) (xy 532.13 44.45)
 		)
 		(stroke
@@ -5901,16 +5889,6 @@
 	)
 	(wire
 		(pts
-			(xy 496.57 175.26) (xy 491.49 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85159daa-e454-497c-97cd-3814b5aab3e6")
-	)
-	(wire
-		(pts
 			(xy 293.37 48.26) (xy 302.26 48.26)
 		)
 		(stroke
@@ -6071,16 +6049,6 @@
 	)
 	(wire
 		(pts
-			(xy 492.76 201.93) (xy 492.76 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a3fad4b-64c7-4375-b71b-0d6a80159155")
-	)
-	(wire
-		(pts
 			(xy 353.06 213.36) (xy 342.9 213.36)
 		)
 		(stroke
@@ -6172,7 +6140,7 @@
 	)
 	(wire
 		(pts
-			(xy 492.76 205.74) (xy 497.84 205.74)
+			(xy 490.22 205.74) (xy 497.84 205.74)
 		)
 		(stroke
 			(width 0)
@@ -6332,16 +6300,6 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 175.26) (xy 491.49 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf2088dd-13b2-488f-94ed-68fdc5050a51")
-	)
-	(wire
-		(pts
 			(xy 81.28 270.51) (xy 115.57 270.51)
 		)
 		(stroke
@@ -6452,7 +6410,7 @@
 	)
 	(wire
 		(pts
-			(xy 488.95 179.07) (xy 491.49 179.07)
+			(xy 488.95 179.07) (xy 496.57 179.07)
 		)
 		(stroke
 			(width 0)
@@ -6639,16 +6597,6 @@
 			(type default)
 		)
 		(uuid "de30fdcd-e929-4a8d-8470-034dd1b0d868")
-	)
-	(wire
-		(pts
-			(xy 490.22 205.74) (xy 492.76 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de3d2323-2e36-4595-8d70-b257a059468e")
 	)
 	(wire
 		(pts
@@ -7488,6 +7436,28 @@
 		(uuid "08a6994e-d140-43ac-8adc-37a38f38636e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 57.4799 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Protected_12V"
+		(shape output)
+		(at 490.22 201.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0a1a3cb7-ed8f-499e-9d6d-d1127d59ddf0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 473.6882 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8720,6 +8690,28 @@
 		(uuid "c06338f7-9e98-46d6-9d61-14a88c52a985")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 480.0272 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Protected_12V"
+		(shape output)
+		(at 488.95 175.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c20efc3d-894f-491c-872f-d5f4e1cca5a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 472.4182 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
