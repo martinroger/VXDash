@@ -63,6 +63,11 @@
           "width": 0.1524
         },
         {
+          "gap": 0.1524,
+          "via_gap": 0.1524,
+          "width": 0.254
+        },
+        {
           "gap": 0.254,
           "via_gap": 0.254,
           "width": 0.381
@@ -556,8 +561,8 @@
       {
         "bus_width": 12,
         "clearance": 0.1524,
-        "diff_pair_gap": 0.2032,
-        "diff_pair_width": 0.2032,
+        "diff_pair_gap": 0.1524,
+        "diff_pair_width": 0.3048,
         "line_style": 0,
         "microvia_diameter": 0.6,
         "microvia_drill": 0.3,
@@ -676,10 +681,6 @@
       {
         "netclass": "Sense",
         "pattern": "GND_Sense_*"
-      },
-      {
-        "netclass": "Diff_Pair",
-        "pattern": "CAN_?"
       },
       {
         "netclass": "Diff_Pair",
