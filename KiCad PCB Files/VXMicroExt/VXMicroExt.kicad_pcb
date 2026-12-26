@@ -132,6 +132,7 @@
 			(psnegative no)
 			(psa4output no)
 			(plot_black_and_white yes)
+			(plotinvisibletext no)
 			(sketchpadsonfab no)
 			(plotpadnumbers no)
 			(hidednponfab no)
@@ -92889,16 +92890,6 @@
 		)
 	)
 	(gr_line
-		(start 84.020856 62.803836)
-		(end 84.020856 136.803836)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "f1ab740a-39a4-4ad3-ac4d-b44cc85db0a8")
-	)
-	(gr_line
 		(start 84.020856 136.803836)
 		(end 214.020856 136.803836)
 		(stroke
@@ -92907,6 +92898,16 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "2d9510ba-ff6b-47fe-a94a-303fbb06e5c3")
+	)
+	(gr_line
+		(start 214.020856 136.803836)
+		(end 214.020856 62.803836)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5fca4241-9900-4a83-90f1-aa042e5df013")
 	)
 	(gr_line
 		(start 214.020856 62.803836)
@@ -92919,187 +92920,19 @@
 		(uuid "e7bbc655-7de2-47f4-83e6-5e7d738cf97f")
 	)
 	(gr_line
-		(start 214.020856 136.803836)
-		(end 214.020856 62.803836)
+		(start 84.020856 62.803836)
+		(end 84.020856 136.803836)
 		(stroke
 			(width 0.15)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "5fca4241-9900-4a83-90f1-aa042e5df013")
-	)
-	(gr_text "BOOT"
-		(at 248.23862 -36.150497 -315)
-		(layer "F.SilkS")
-		(uuid "2ab20a6e-9923-4ef4-8fe8-e1a605c208b5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "~{TERMINATION}"
-		(at 193.077856 114.607836 -270)
-		(layer "F.SilkS")
-		(uuid "bb447349-d19d-4db1-995e-09d215b2be61")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
+		(uuid "f1ab740a-39a4-4ad3-ac4d-b44cc85db0a8")
 	)
 	(gr_text "GND"
 		(at 120.572856 137.781836 -0)
 		(layer "F.SilkS")
 		(uuid "0b0a5814-a7b0-4de0-8aa8-0bb49f468a9f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "C_H"
-		(at 120.572856 140.261836 -0)
-		(layer "F.SilkS")
-		(uuid "dc698c4c-9147-4060-8364-d790a8a6fe8f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "C_L"
-		(at 120.826856 142.861836 -0)
-		(layer "F.SilkS")
-		(uuid "a4cb4ba3-6931-4a31-88c1-54c464192d8a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "VBUS"
-		(at 252.090172 -25.609497 0)
-		(layer "F.SilkS")
-		(uuid "373c34cb-92ef-48fb-a15e-316587a3b8c5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "VCC"
-		(at 253.106172 -28.911497 0)
-		(layer "F.SilkS")
-		(uuid "7c30ec8e-3921-43c0-bd2a-cd1dae095a73")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "EXPANDER INT"
-		(at 266.114856 -4.518164 0)
-		(layer "F.SilkS")
-		(uuid "69a1ce7b-c6d7-4c5d-9b0c-a27a9cfc1104")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "SCL"
-		(at 268.908856 -0.327164 0)
-		(layer "F.SilkS")
-		(uuid "a96615e7-5f3c-49c1-b3ad-ca6c89629685")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "${TITLE}\n(c) ${COMPANY}\nv${REVISION} - ${ISSUE_DATE}\nNOT FOR ROAD USE"
-		(at 232.840856 -6.296164 0)
-		(layer "F.SilkS")
-		(uuid "4d00685e-0b63-4415-812f-8848ecb6d0a6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "5V"
-		(at 273.480856 -39.316164 0)
-		(layer "F.SilkS")
-		(uuid "81ac17f8-68c7-4d93-8c4d-7b7b67f0206a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify top)
-		)
-	)
-	(gr_text "RESET"
-		(at 237.920856 -21.536164 -0)
-		(layer "F.SilkS")
-		(uuid "d84b1208-c825-4599-ae29-70acee03925b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "SDA"
-		(at 259.383856 -1.216164 0)
-		(layer "F.SilkS")
-		(uuid "4f9fe2e8-bea1-4bed-a70b-a49c01389fe1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "EXPANDER INT"
-		(at 272.718856 -8.074164 -0)
-		(layer "F.SilkS")
-		(uuid "13806635-07d0-4368-8530-eb847e5145a9")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "3V3"
-		(at 279.449856 -1.724164 90)
-		(layer "F.SilkS")
-		(uuid "bb565c79-385a-4239-a732-82bfc94448f8")
 		(effects
 			(font
 				(size 1 1)
@@ -93120,6 +92953,138 @@
 			(justify right)
 		)
 	)
+	(gr_text "GND"
+		(at 258.121172 -45.741497 90)
+		(layer "F.SilkS")
+		(uuid "11011311-9bf2-409c-bc42-ad57577d91e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "EXPANDER INT"
+		(at 272.718856 -8.074164 -0)
+		(layer "F.SilkS")
+		(uuid "13806635-07d0-4368-8530-eb847e5145a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "BOOT"
+		(at 248.23862 -36.150497 -315)
+		(layer "F.SilkS")
+		(uuid "2ab20a6e-9923-4ef4-8fe8-e1a605c208b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "VBUS"
+		(at 252.090172 -25.609497 0)
+		(layer "F.SilkS")
+		(uuid "373c34cb-92ef-48fb-a15e-316587a3b8c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "${TITLE}\n(c) ${COMPANY}\nv${REVISION} - ${ISSUE_DATE}\nNOT FOR ROAD USE"
+		(at 232.840856 -6.296164 0)
+		(layer "F.SilkS")
+		(uuid "4d00685e-0b63-4415-812f-8848ecb6d0a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SDA"
+		(at 259.383856 -1.216164 0)
+		(layer "F.SilkS")
+		(uuid "4f9fe2e8-bea1-4bed-a70b-a49c01389fe1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "EXPANDER INT"
+		(at 266.114856 -4.518164 0)
+		(layer "F.SilkS")
+		(uuid "69a1ce7b-c6d7-4c5d-9b0c-a27a9cfc1104")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "VCC"
+		(at 253.106172 -28.911497 0)
+		(layer "F.SilkS")
+		(uuid "7c30ec8e-3921-43c0-bd2a-cd1dae095a73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "5V"
+		(at 273.480856 -39.316164 0)
+		(layer "F.SilkS")
+		(uuid "81ac17f8-68c7-4d93-8c4d-7b7b67f0206a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify top)
+		)
+	)
+	(gr_text "C_L"
+		(at 120.826856 142.861836 -0)
+		(layer "F.SilkS")
+		(uuid "a4cb4ba3-6931-4a31-88c1-54c464192d8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SCL"
+		(at 268.908856 -0.327164 0)
+		(layer "F.SilkS")
+		(uuid "a96615e7-5f3c-49c1-b3ad-ca6c89629685")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "RX0"
 		(at 255.454172 -45.741497 90)
 		(layer "F.SilkS")
@@ -93132,16 +93097,52 @@
 			(justify right)
 		)
 	)
-	(gr_text "GND"
-		(at 258.121172 -45.741497 90)
+	(gr_text "~{TERMINATION}"
+		(at 193.077856 114.607836 -270)
 		(layer "F.SilkS")
-		(uuid "11011311-9bf2-409c-bc42-ad57577d91e1")
+		(uuid "bb447349-d19d-4db1-995e-09d215b2be61")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15)
 			)
-			(justify right)
+			(justify left)
+		)
+	)
+	(gr_text "3V3"
+		(at 279.449856 -1.724164 90)
+		(layer "F.SilkS")
+		(uuid "bb565c79-385a-4239-a732-82bfc94448f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "RESET"
+		(at 237.920856 -21.536164 -0)
+		(layer "F.SilkS")
+		(uuid "d84b1208-c825-4599-ae29-70acee03925b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "C_H"
+		(at 120.572856 140.261836 -0)
+		(layer "F.SilkS")
+		(uuid "dc698c4c-9147-4060-8364-d790a8a6fe8f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
 		)
 	)
 	(gr_text "3V3"
