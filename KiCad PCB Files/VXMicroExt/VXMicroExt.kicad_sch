@@ -4705,16 +4705,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 57.15) (xy 78.74 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d4f8563-37b5-422a-9603-27825d56d06b")
-	)
-	(wire
-		(pts
 			(xy 342.9 175.26) (xy 353.06 175.26)
 		)
 		(stroke
@@ -4873,6 +4863,16 @@
 			(type default)
 		)
 		(uuid "19c6a326-1ddd-4f38-bf02-492010b068ba")
+	)
+	(wire
+		(pts
+			(xy 77.47 44.45) (xy 77.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19dcb587-05da-4409-8a1a-c2594d067ef2")
 	)
 	(wire
 		(pts
@@ -5374,16 +5374,6 @@
 			(type default)
 		)
 		(uuid "464fb044-21af-44fd-83be-7f09e427aabe")
-	)
-	(wire
-		(pts
-			(xy 80.01 44.45) (xy 80.01 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a3860ef-02ac-41e9-83f0-44abbbfc8bc5")
 	)
 	(wire
 		(pts
@@ -6085,6 +6075,16 @@
 			(type default)
 		)
 		(uuid "8da0193e-b178-4d62-999a-4c5b43f7fff8")
+	)
+	(wire
+		(pts
+			(xy 81.28 57.15) (xy 81.28 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1bb124-8fbb-47d4-9ffc-2f03ab0bc4c2")
 	)
 	(wire
 		(pts
@@ -6839,6 +6839,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 57.15) (xy 78.74 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b12385-bc93-4669-8d33-49d60100d7f9")
+	)
+	(wire
+		(pts
 			(xy 553.72 49.53) (xy 556.26 49.53)
 		)
 		(stroke
@@ -6949,16 +6959,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 57.15) (xy 81.28 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef8201bc-5dce-420b-af8e-aa79c53ddd42")
-	)
-	(wire
-		(pts
 			(xy 513.08 361.95) (xy 509.27 361.95)
 		)
 		(stroke
@@ -6966,6 +6966,16 @@
 			(type default)
 		)
 		(uuid "efce2303-8a8b-4aff-b152-932b82f9763a")
+	)
+	(wire
+		(pts
+			(xy 80.01 44.45) (xy 80.01 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f121ca73-1c59-489a-8504-5d04fa72eda6")
 	)
 	(wire
 		(pts
@@ -7076,16 +7086,6 @@
 			(type default)
 		)
 		(uuid "fc09fca8-857c-4513-af23-fad493e5b904")
-	)
-	(wire
-		(pts
-			(xy 77.47 44.45) (xy 77.47 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc0bf6b4-f187-400d-ba5f-118781cb2a12")
 	)
 	(wire
 		(pts
@@ -7962,22 +7962,22 @@
 	)
 	(global_label "5V_SENSOR_2"
 		(shape output)
-		(at 80.01 44.45 90)
+		(at 81.28 59.69 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "362f55a5-0d26-4bf3-a9a0-a07d64bc535a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.01 29.1772 90)
+			(at 81.28 74.9628 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -8072,28 +8072,6 @@
 	)
 	(global_label "5V_SENSOR_1"
 		(shape output)
-		(at 77.47 44.45 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3c552eb7-cafa-4e42-8692-b7409013de94")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.47 29.1772 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "GND_5V_Sensor_1"
-		(shape output)
 		(at 78.74 59.69 270)
 		(fields_autoplaced yes)
 		(effects
@@ -8102,14 +8080,36 @@
 			)
 			(justify right)
 		)
-		(uuid "3dd5c3da-7759-47b8-b5dd-d508db8c2d5d")
+		(uuid "3c552eb7-cafa-4e42-8692-b7409013de94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 78.7123 90)
+			(at 78.74 74.9628 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND_5V_Sensor_1"
+		(shape output)
+		(at 77.47 44.45 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3dd5c3da-7759-47b8-b5dd-d508db8c2d5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.47 25.4277 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -8204,22 +8204,22 @@
 	)
 	(global_label "GND_5V_Sensor_2"
 		(shape output)
-		(at 81.28 59.69 270)
+		(at 80.01 44.45 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "4d512238-af89-418b-af81-877b7ec9bcb1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.28 78.7123 90)
+			(at 80.01 25.4277 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
