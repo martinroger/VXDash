@@ -900,6 +900,26 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 113.03) (xy 204.47 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f404cb4-95b9-4a5f-bf22-5f08aefab2ae")
+	)
+	(wire
+		(pts
+			(xy 204.47 124.46) (xy 240.03 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26f9b1cf-553d-43ab-96bc-f361daef6ba5")
+	)
+	(wire
+		(pts
 			(xy 187.96 62.23) (xy 187.96 105.41)
 		)
 		(stroke
@@ -910,7 +930,17 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 115.57) (xy 284.48 115.57)
+			(xy 203.2 101.6) (xy 203.2 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31ac4869-1bce-4cd5-8dc2-be699f8bc168")
+	)
+	(wire
+		(pts
+			(xy 275.59 135.89) (xy 281.94 135.89)
 		)
 		(stroke
 			(width 0)
@@ -920,7 +950,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 149.86) (xy 284.48 149.86)
+			(xy 275.59 101.6) (xy 281.94 101.6)
 		)
 		(stroke
 			(width 0)
@@ -930,23 +960,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 127) (xy 217.17 118.11)
+			(xy 203.2 135.89) (xy 240.03 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3b2014c6-6f17-49e3-a1de-408b060632d1")
-	)
-	(wire
-		(pts
-			(xy 215.9 120.65) (xy 215.9 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f564ead-ac3b-4762-9ab9-aa8d776cd4fe")
+		(uuid "5045ae05-e6e3-4d4e-bf84-1eb7dad8a0fb")
 	)
 	(wire
 		(pts
@@ -990,13 +1010,13 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 120.65) (xy 215.9 120.65)
+			(xy 204.47 113.03) (xy 240.03 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a532f56-b87c-48b4-bc49-b63dbffc10b4")
+		(uuid "6f33d818-85a9-409c-855f-c9a016f3b111")
 	)
 	(wire
 		(pts
@@ -1010,13 +1030,13 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 115.57) (xy 242.57 115.57)
+			(xy 203.2 101.6) (xy 240.03 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8331db26-e04a-4aa6-a339-42afe6da32cf")
+		(uuid "75a6b619-56c7-480f-881a-1f3927a31951")
 	)
 	(wire
 		(pts
@@ -1030,6 +1050,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 123.19) (xy 203.2 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85338ee7-eae4-4acd-badd-a62cc51aff12")
+	)
+	(wire
+		(pts
 			(xy 144.78 118.11) (xy 177.8 118.11)
 		)
 		(stroke
@@ -1037,16 +1067,6 @@
 			(type default)
 		)
 		(uuid "89891781-cdb5-40a8-b433-a10803ae36d9")
-	)
-	(wire
-		(pts
-			(xy 217.17 127) (xy 242.57 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b7154ff-4181-44eb-be38-9c3d4c62cc86")
 	)
 	(wire
 		(pts
@@ -1070,36 +1090,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 149.86) (xy 242.57 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fd3cedf-d020-4ffd-bb8e-4772ef95eeff")
-	)
-	(wire
-		(pts
-			(xy 214.63 123.19) (xy 198.12 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a24eb4c5-4ea2-4926-b662-ba500e1e58b1")
-	)
-	(wire
-		(pts
-			(xy 198.12 118.11) (xy 217.17 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6d7507f-f886-4a4b-8cf8-c8dbdecc6eb4")
-	)
-	(wire
-		(pts
 			(xy 175.26 62.23) (xy 175.26 67.31)
 		)
 		(stroke
@@ -1107,6 +1097,16 @@
 			(type default)
 		)
 		(uuid "a89128ee-7735-4754-b379-f47ebc1b3f0e")
+	)
+	(wire
+		(pts
+			(xy 204.47 118.11) (xy 198.12 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95d8713-aa1f-49c9-8a4a-c66c499bd005")
 	)
 	(wire
 		(pts
@@ -1120,13 +1120,23 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 138.43) (xy 284.48 138.43)
+			(xy 275.59 113.03) (xy 281.94 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ab3a8d58-128f-4dd2-b76a-f7d925439002")
+	)
+	(wire
+		(pts
+			(xy 203.2 115.57) (xy 198.12 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b06c3a6b-253e-40b0-bbc6-55a17ed0f0dd")
 	)
 	(wire
 		(pts
@@ -1160,7 +1170,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 127) (xy 284.48 127)
+			(xy 275.59 124.46) (xy 281.94 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1180,13 +1190,23 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 138.43) (xy 215.9 138.43)
+			(xy 204.47 124.46) (xy 204.47 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dbbb219e-2149-4b16-8c14-3c49fecc4dec")
+		(uuid "df8ed83e-aabf-448b-ae43-8cacf38a42ee")
+	)
+	(wire
+		(pts
+			(xy 204.47 120.65) (xy 198.12 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea2bba07-3602-4074-b344-b4fd90482e83")
 	)
 	(wire
 		(pts
@@ -1200,13 +1220,13 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 123.19) (xy 214.63 149.86)
+			(xy 203.2 123.19) (xy 203.2 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fc9f8b60-930b-46e0-8c3f-2fb788caca18")
+		(uuid "f84208a9-ca67-408f-8417-60911969506e")
 	)
 	(wire
 		(pts
@@ -1229,7 +1249,7 @@
 		(uuid "0e6c9d04-db53-4533-a44e-084a97b33cf2")
 	)
 	(label "5V_sense_1"
-		(at 200.66 115.57 0)
+		(at 227.33 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1238,28 +1258,28 @@
 		)
 		(uuid "46fdb3a2-62cc-4b8e-ba68-17a69becf602")
 	)
-	(label "5V_source_2"
-		(at 200.66 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "73f07991-a390-45f9-bef1-ec784f507ced")
-	)
 	(label "5V_source_1"
-		(at 200.66 120.65 0)
+		(at 227.33 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "799494bc-5e25-44f9-ba0f-b30449312f11")
+		(uuid "54f2a60f-4644-485d-95ce-0c43702c6fca")
+	)
+	(label "5V_source_2"
+		(at 227.33 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd0b223b-bcae-4d72-881d-e95173580f41")
 	)
 	(label "5V_sense_2"
-		(at 200.66 118.11 0)
+		(at 227.33 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1292,7 +1312,7 @@
 	)
 	(hierarchical_label "Source_5V_2"
 		(shape input)
-		(at 284.48 149.86 0)
+		(at 281.94 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1336,7 +1356,7 @@
 	)
 	(hierarchical_label "Source_5V_1"
 		(shape input)
-		(at 284.48 138.43 0)
+		(at 281.94 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1358,7 +1378,7 @@
 	)
 	(hierarchical_label "Sensor_5V_IN_2"
 		(shape input)
-		(at 284.48 127 0)
+		(at 281.94 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1380,7 +1400,7 @@
 	)
 	(hierarchical_label "Sensor_5V_IN_1"
 		(shape input)
-		(at 284.48 115.57 0)
+		(at 281.94 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2108,7 +2128,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 135.89)
+		(at 240.03 110.49)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2124,7 +2144,7 @@
 		)
 		(uuid "02bea3aa-1277-49e3-84fc-a707a4944c45")
 		(property "Sheetname" "Safe ADS divider 3"
-			(at 242.57 135.1784 0)
+			(at 240.03 109.7784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2133,7 +2153,7 @@
 			)
 		)
 		(property "Sheetfile" "Safe_ADS_divider.kicad_sch"
-			(at 242.57 141.5546 0)
+			(at 240.03 116.1546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2142,7 +2162,7 @@
 			)
 		)
 		(pin "ADS_out" output
-			(at 242.57 138.43 180)
+			(at 240.03 113.03 180)
 			(uuid "99a08880-e621-4359-b68d-ba20890fcc25")
 			(effects
 				(font
@@ -2152,7 +2172,7 @@
 			)
 		)
 		(pin "Sense_IN" input
-			(at 278.13 138.43 0)
+			(at 275.59 113.03 0)
 			(uuid "1b410105-60f0-4ed0-a8d2-dc57af23760c")
 			(effects
 				(font
@@ -2170,7 +2190,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 124.46)
+		(at 240.03 121.92)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2186,7 +2206,7 @@
 		)
 		(uuid "50d54d03-8355-41e7-8096-52affd406ead")
 		(property "Sheetname" "Safe ADS divider 2"
-			(at 242.57 123.7484 0)
+			(at 240.03 121.2084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2195,7 +2215,7 @@
 			)
 		)
 		(property "Sheetfile" "Safe_ADS_divider.kicad_sch"
-			(at 242.57 130.1246 0)
+			(at 240.03 127.5846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2204,7 +2224,7 @@
 			)
 		)
 		(pin "ADS_out" output
-			(at 242.57 127 180)
+			(at 240.03 124.46 180)
 			(uuid "9e3492f9-e438-4e99-94f3-690ffc52563a")
 			(effects
 				(font
@@ -2214,7 +2234,7 @@
 			)
 		)
 		(pin "Sense_IN" input
-			(at 278.13 127 0)
+			(at 275.59 124.46 0)
 			(uuid "60d75656-7005-419e-9235-1a8850e4a5d5")
 			(effects
 				(font
@@ -2232,7 +2252,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 147.32)
+		(at 240.03 99.06)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2248,7 +2268,7 @@
 		)
 		(uuid "aa570d98-f820-4607-83df-0817e5e0bdbc")
 		(property "Sheetname" "Safe ADS divider 4"
-			(at 242.57 146.6084 0)
+			(at 240.03 98.3484 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2257,7 +2277,7 @@
 			)
 		)
 		(property "Sheetfile" "Safe_ADS_divider.kicad_sch"
-			(at 242.57 152.9846 0)
+			(at 240.03 104.7246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2266,7 +2286,7 @@
 			)
 		)
 		(pin "ADS_out" output
-			(at 242.57 149.86 180)
+			(at 240.03 101.6 180)
 			(uuid "ed499764-93e0-4a1a-a7ba-cb6738458d08")
 			(effects
 				(font
@@ -2276,7 +2296,7 @@
 			)
 		)
 		(pin "Sense_IN" input
-			(at 278.13 149.86 0)
+			(at 275.59 101.6 0)
 			(uuid "6475304a-6938-4604-843b-466818da78ce")
 			(effects
 				(font
@@ -2294,7 +2314,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 113.03)
+		(at 240.03 133.35)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2310,7 +2330,7 @@
 		)
 		(uuid "df1c8f23-3c68-43f3-afe5-a3c9522b066f")
 		(property "Sheetname" "Safe ADS divider 1"
-			(at 242.57 112.3184 0)
+			(at 240.03 132.6384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2319,7 +2339,7 @@
 			)
 		)
 		(property "Sheetfile" "Safe_ADS_divider.kicad_sch"
-			(at 242.57 118.6946 0)
+			(at 240.03 139.0146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2328,7 +2348,7 @@
 			)
 		)
 		(pin "ADS_out" output
-			(at 242.57 115.57 180)
+			(at 240.03 135.89 180)
 			(uuid "6663d00a-df47-4896-907a-96df0e1571d0")
 			(effects
 				(font
@@ -2338,7 +2358,7 @@
 			)
 		)
 		(pin "Sense_IN" input
-			(at 278.13 115.57 0)
+			(at 275.59 135.89 0)
 			(uuid "f6444d64-e194-485f-bd84-f7695a17c59d")
 			(effects
 				(font
