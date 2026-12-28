@@ -1159,7 +1159,7 @@
 	)
 	(text_box "Vref = 150mV\n(39/859)*3.3V\nRequires tracking Vsupply"
 		(exclude_from_sim no)
-		(at 255.27 124.46 0)
+		(at 267.97 115.57 0)
 		(size 27.94 8.89)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1184,12 +1184,6 @@
 		(uuid "0142eaf4-fa9c-44c7-939b-ab3cb8109b4f")
 	)
 	(junction
-		(at 248.92 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68caf26c-2631-4c90-8ae0-fea405cae0f6")
-	)
-	(junction
 		(at 154.94 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1212,12 +1206,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "beb7ee97-e2ef-4ff2-ba2c-5cc7991951b8")
-	)
-	(junction
-		(at 248.92 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4fc9413-6179-4a1f-abe4-375453c86d17")
 	)
 	(junction
 		(at 142.24 115.57)
@@ -1271,16 +1259,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 137.16) (xy 248.92 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e9007fd-e113-446d-b08a-393cec023076")
-	)
-	(wire
-		(pts
 			(xy 237.49 127) (xy 237.49 137.16)
 		)
 		(stroke
@@ -1291,37 +1269,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 138.43) (xy 255.27 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "105637bd-1889-4757-a9c2-dcb7ec04763a")
-	)
-	(wire
-		(pts
-			(xy 248.92 148.59) (xy 248.92 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1497f152-ea21-4caf-9f0d-b79de709be2f")
-	)
-	(wire
-		(pts
-			(xy 248.92 139.7) (xy 248.92 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "168255dd-d0c6-4a56-9c45-ab7b2c51571a")
-	)
-	(wire
-		(pts
-			(xy 248.92 148.59) (xy 248.92 147.32)
+			(xy 248.92 147.32) (xy 248.92 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1348,16 +1296,6 @@
 			(type default)
 		)
 		(uuid "2000fbdb-bbb6-4c36-8453-a36aa5952c79")
-	)
-	(wire
-		(pts
-			(xy 255.27 148.59) (xy 248.92 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25d9ff3b-cf24-4f1d-ae7f-2c2cd8ede77b")
 	)
 	(wire
 		(pts
@@ -1411,6 +1349,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 137.16) (xy 248.92 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d951cfc-f3a5-45f3-a58a-f9b15ef9d196")
+	)
+	(wire
+		(pts
 			(xy 142.24 115.57) (xy 154.94 115.57)
 		)
 		(stroke
@@ -1458,6 +1406,16 @@
 			(type default)
 		)
 		(uuid "6f2bf7e5-94e5-4c22-88bb-53831a4c554c")
+	)
+	(wire
+		(pts
+			(xy 257.81 127) (xy 257.81 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6268d2-bdf5-4409-8b9e-a7e241aa61e1")
 	)
 	(wire
 		(pts
@@ -1541,6 +1499,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 124.46) (xy 248.92 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a395bbb4-6394-4dee-a0af-9ccad21f867e")
+	)
+	(wire
+		(pts
 			(xy 142.24 115.57) (xy 142.24 120.65)
 		)
 		(stroke
@@ -1591,7 +1559,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 138.43) (xy 255.27 138.43)
+			(xy 248.92 137.16) (xy 257.81 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1711,13 +1679,13 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 147.32) (xy 255.27 148.59)
+			(xy 257.81 137.16) (xy 257.81 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f8a140df-6891-4d8b-91b2-e9bff716c393")
+		(uuid "f860c742-8dc6-4c2b-9a9e-864925e9d49f")
 	)
 	(label "Batt_sense_scaled"
 		(at 193.04 173.99 0)
@@ -2929,7 +2897,7 @@
 	)
 	(symbol
 		(lib_id "VXDash_passives:Cap_MLCC")
-		(at 255.27 143.51 180)
+		(at 257.81 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2938,25 +2906,25 @@
 		(fields_autoplaced yes)
 		(uuid "cf68b03f-1d8d-4d0a-bc9b-6ea28427d8cc")
 		(property "Reference" "C49"
-			(at 259.08 140.9699 0)
+			(at 261.62 128.2699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "100n"
-			(at 259.08 143.5099 0)
+			(at 261.62 130.8099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 254.3048 139.7 0)
+			(at 258.7752 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2965,7 +2933,7 @@
 			)
 		)
 		(property "Datasheet" "http://datasheet.octopart.com/CL10B104KB8NNWC-Samsung-datasheet-8326407.pdf"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2974,7 +2942,7 @@
 			)
 		)
 		(property "Description" "MLCC 100nF 50V X7R ±10% 0603"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2983,16 +2951,16 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 259.08 146.0499 0)
+			(at 261.62 133.3499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Tol" "10%"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3001,7 +2969,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3010,7 +2978,7 @@
 			)
 		)
 		(property "MFT" "Samsung Electro-Mechanics"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3019,7 +2987,7 @@
 			)
 		)
 		(property "MFT_PN" "CL10B104KB8NNWC"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3028,7 +2996,7 @@
 			)
 		)
 		(property "LCSC" "C16194176"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3037,7 +3005,7 @@
 			)
 		)
 		(property "LCSC alt" "C1591"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3046,7 +3014,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3055,7 +3023,7 @@
 			)
 		)
 		(property "PBX_MFT" "Samsung Electro-Mechanics"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3064,7 +3032,7 @@
 			)
 		)
 		(property "PBX_PN" "CL10B104KB8NNWC"
-			(at 255.27 143.51 0)
+			(at 257.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
