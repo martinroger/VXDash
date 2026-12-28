@@ -108,9 +108,9 @@
 		(end -23.5 14.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "e1e57e52-f031-4ed7-9cf7-e19edd7cea7a")
 	)
 	(fp_line
@@ -118,9 +118,9 @@
 		(end 23 14.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "56bf48eb-dab0-46dc-b7cc-367144aab2a3")
 	)
 	(fp_line
@@ -128,9 +128,9 @@
 		(end -23.5 6.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "a97fba85-79a0-4b4e-ba52-cd9c882a9bd4")
 	)
 	(fp_line
@@ -138,9 +138,9 @@
 		(end 23 6.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "287293f7-d846-4181-b6e3-6031edecfb00")
 	)
 	(fp_rect
@@ -260,7 +260,7 @@
 			)
 		)
 	)
-	(fp_text user "No PCB zone for 6437288"
+	(fp_text user "PCB edgefor 6437288"
 		(at 0 11 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -633,7 +633,7 @@
 	(model "${KIPRJMOD}/../Lib/3d/TE_6437288_Superseal_34P.step"
 		(hide yes)
 		(offset
-			(xyz 0.01 -11.75 -3.5)
+			(xyz 0.01 -11.75 0)
 		)
 		(scale
 			(xyz 1 1 1)
